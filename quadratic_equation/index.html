@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quadratic Equation</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <form action="process.php" method="post">
+        <table>
+            <tr>
+                <th colspan="7">Solve Quadratic Equation: ax^2 + bx + c = 0</th>
+            </tr>
+
+            <tr>
+                <td><label for="Equation">Equation: </label></td>
+                <td><input type="text" id="a" name="a" required></td>
+                <td>x^2 +</td>
+                <td><input type="text" id="b" name="b" required></td>
+                <td>x</td>
+                <td><input type="text" id="c" name="c" required></td>
+                <td>= 0</td>
+            </tr>
+
+            <tr>
+                <td><label for="">Solution: </label></td>
+                <td colspan="3"><input type="text" id="Solution" name="solution"></td>
+            </tr>
+            <tr>
+                <td colspan="7"><button type="submit">Export</button></td>
+            </tr>
+        </table>
+    </form>
+</body>
+</html>

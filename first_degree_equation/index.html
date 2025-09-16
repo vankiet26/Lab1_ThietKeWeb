@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>First Degree Equation</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <form action="process.php" method="post">
+        <table>
+            <tr>
+                <th colspan="5">Solve First Degree Equation: ax + b = 0</th>
+            </tr>
+
+            <tr>
+                <td><label for="Equation">Equation: </label></td>
+                <td><input type="text" id="equation_one" name="equation_one" required></td>
+                <td>x +</td>
+                <td><input type="text" id="equation_two" name="equation_two" required></td>
+                <td>= 0</td>
+            </tr>
+
+            <tr>
+                <td><label for="">Solution: </label></td>
+                <td><input type="text" id="Solution" name="solution"></td>
+            </tr>
+            <tr>
+                <td colspan="5"><button type="submit">Export</button></td>
+            </tr>
+        </table>
+    </form>
+</body>
+</html>
